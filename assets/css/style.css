@@ -648,3 +648,117 @@ body {
     padding: 22px 18px;
   }
 }
+
+.site-footer {
+  padding: 60px 0 24px;
+  background: linear-gradient(180deg, #102a43 0%, #14213d 62%, #1f2f4e 100%);
+  color: #f7fafc;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: minmax(240px, 1.6fr) repeat(3, minmax(180px, 1fr));
+  gap: 32px;
+  align-items: start;
+}
+
+.footer-brand .logo {
+  font-size: 1.7rem;
+  margin-bottom: 14px;
+}
+
+.footer-brand p {
+  max-width: 380px;
+  line-height: 1.8;
+  color: rgba(247, 250, 252, 0.82);
+}
+
+.footer-links h3,
+.footer-categories h3,
+.footer-contact h3 {
+  margin-bottom: 18px;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: #f3e7cf;
+}
+
+.footer-links ul,
+.footer-categories ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.footer-links a,
+.footer-categories a {
+  color: rgba(247, 250, 252, 0.82);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover,
+.footer-categories a:hover {
+  color: #f3e7cf;
+}
+
+.footer-contact p {
+  margin-bottom: 10px;
+  color: rgba(247, 250, 252, 0.82);
+}
+
+.footer-social {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.footer-social a {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  text-decoration: none;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.footer-social a:hover {
+  transform: translateY(-2px);
+  background: rgba(243, 231, 207, 0.2);
+}
+
+.footer-bottom {
+  margin-top: 38px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgba(247, 250, 252, 0.68);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 1023px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(220px, 1fr));
+  }
+}
+
+@media (max-width: 639px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
